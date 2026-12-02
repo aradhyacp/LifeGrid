@@ -58,9 +58,9 @@ export const devices = [
         clockHeight: 0.25
     },
 
-    // ===== Notch 6.1" (13/13 Pro, 14) =====
+    // ===== Notch 6.1" (12/12 Pro, 13/13 Pro, 14) =====
     {
-        name: "iPhone 13 / 13 Pro / 14",
+        name: "iPhone 12 / 12 Pro / 13 / 13 Pro / 14",
         width: 1170,
         height: 2532,
         category: "iPhone",
@@ -78,24 +78,7 @@ export const devices = [
         clockHeight: 0.25
     },
 
-    // ===== Notch 6.1" (12 / 12 Pro) =====
-    {
-        name: "iPhone 12 Pro",
-        width: 1170,
-        height: 2532,
-        category: "iPhone",
-        notchHeight: 0.11,
-        clockHeight: 0.25
-    },
-    {
-        name: "iPhone 12",
-        width: 1170,
-        height: 2532,
-        category: "iPhone",
-        notchHeight: 0.11,
-        clockHeight: 0.25
-    },
-
+    
     // ===== iPhone SE =====
     {
         name: "iPhone SE (3rd gen)",
@@ -380,15 +363,7 @@ export const devices = [
         clockHeight: 0.05
     },
     {
-        name: "iPad Air 11\" (M2 / M3 / M4)",
-        width: 1640,
-        height: 2360,
-        category: "iPad",
-        notchHeight: 0,
-        clockHeight: 0.05
-    },
-    {
-        name: "iPad Air",
+        name: "iPad Air 10.9\" / 11\" (4th gen – M4)",
         width: 1640,
         height: 2360,
         category: "iPad",
@@ -404,15 +379,7 @@ export const devices = [
         clockHeight: 0.05
     },
     {
-        name: "iPad (A16)",
-        width: 1640,
-        height: 2360,
-        category: "iPad",
-        notchHeight: 0,
-        clockHeight: 0.05
-    },
-    {
-        name: "iPad 10.9\" (10th gen)",
+        name: "iPad 10.9\" (10th gen / A16)",
         width: 1640,
         height: 2360,
         category: "iPad",
@@ -436,15 +403,7 @@ export const devices = [
         clockHeight: 0.05
     },
     {
-        name: "iPad mini 8.3\" (A17 Pro)",
-        width: 1488,
-        height: 2266,
-        category: "iPad",
-        notchHeight: 0,
-        clockHeight: 0.05
-    },
-    {
-        name: "iPad mini 8.3\" (6th gen)",
+        name: "iPad mini 8.3\" (6th gen / A17 Pro)",
         width: 1488,
         height: 2266,
         category: "iPad",
@@ -471,7 +430,6 @@ export function getIPhonesBySeries() {
         '15': [],
         '14': [],
         '13': [],
-        '12': [],
         'SE': []
     };
 
@@ -481,7 +439,6 @@ export function getIPhonesBySeries() {
         else if (device.name.includes('15')) series['15'].push(device);
         else if (device.name.includes('14')) series['14'].push(device);
         else if (device.name.includes('13')) series['13'].push(device);
-        else if (device.name.includes('12')) series['12'].push(device);
         else if (device.name.includes('SE')) series['SE'].push(device);
     });
 
