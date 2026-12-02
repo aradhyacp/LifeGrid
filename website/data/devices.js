@@ -58,9 +58,9 @@ export const devices = [
         clockHeight: 0.25
     },
 
-    // ===== Notch 6.1" (13/13 Pro, 14) =====
+    // ===== Notch 6.1" (12/12 Pro, 13/13 Pro, 14) =====
     {
-        name: "iPhone 13 / 13 Pro / 14",
+        name: "iPhone 12 / 12 Pro / 13 / 13 Pro / 14",
         width: 1170,
         height: 2532,
         category: "iPhone",
@@ -78,6 +78,7 @@ export const devices = [
         clockHeight: 0.25
     },
 
+    
     // ===== iPhone SE =====
     {
         name: "iPhone SE (3rd gen)",
@@ -338,6 +339,14 @@ export const devices = [
         clockHeight: 0.05
     },
     {
+        name: "iPad Pro 11\" (M4 / M5)",
+        width: 1668,
+        height: 2420,
+        category: "iPad",
+        notchHeight: 0,
+        clockHeight: 0.05
+    },
+    {
         name: "iPad Pro 11\"",
         width: 1668,
         height: 2388,
@@ -346,7 +355,15 @@ export const devices = [
         clockHeight: 0.05
     },
     {
-        name: "iPad Air",
+        name: "iPad Air 13\" (M2 / M3 / M4)",
+        width: 2048,
+        height: 2732,
+        category: "iPad",
+        notchHeight: 0,
+        clockHeight: 0.05
+    },
+    {
+        name: "iPad Air 10.9\" / 11\" (4th gen – M4)",
         width: 1640,
         height: 2360,
         category: "iPad",
@@ -362,7 +379,7 @@ export const devices = [
         clockHeight: 0.05
     },
     {
-        name: "iPad 10.9\" (10th gen)",
+        name: "iPad 10.9\" (10th gen / A16)",
         width: 1640,
         height: 2360,
         category: "iPad",
@@ -378,7 +395,15 @@ export const devices = [
         clockHeight: 0.05
     },
     {
-        name: "iPad mini 8.3\" (6th gen)",
+        name: "iPad mini 8.5\" (A20 Pro)",
+        width: 1512,
+        height: 2316,
+        category: "iPad",
+        notchHeight: 0,
+        clockHeight: 0.05
+    },
+    {
+        name: "iPad mini 8.3\" (6th gen / A17 Pro)",
         width: 1488,
         height: 2266,
         category: "iPad",
