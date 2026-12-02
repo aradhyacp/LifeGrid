@@ -871,6 +871,7 @@ const elements = {
     lifeConfig: $('#life-config'),
     goalConfig: $('#goal-config'),
     previewScreen: $('#preview-screen'),
+    deviceFrame: $('.device-frame'),
     generatedUrl: $('#generated-url'),
     copyBtn: $('#copy-btn'),
     yearDay: $('#year-day'),
@@ -1361,6 +1362,13 @@ function selectDevice(deviceName) {
 
     // Update resolution hint
     elements.deviceResolution.textContent = `${device.width} × ${device.height}`;
+
+    // Adapt preview frame shape and notch visibility to the selected device
+    if (elements.deviceFrame) {
+        elements.deviceFrame.dataset.category = device.category;
+        elements.deviceFrame.dataset.notch = device.notchHeight > 0 ? 'true' : 'false';
+        elements.deviceFrame.style.aspectRatio = `${device.width} / ${device.height}`;
+    }
 
     updatePreview();
     updateURL();

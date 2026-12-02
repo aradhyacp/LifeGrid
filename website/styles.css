@@ -1074,6 +1074,32 @@ main {
   background: var(--color-surface-dark);
   border-radius: 44px;
   box-shadow: var(--shadow-subtle);
+  transition: max-width 200ms ease, border-radius 200ms ease;
+}
+
+.device-frame[data-category="iPad"] {
+  max-width: 420px;
+  padding: 12px;
+  border-radius: 26px;
+}
+
+.device-frame[data-category="iPad"] .device-screen {
+  border-radius: 16px;
+}
+
+.device-frame[data-category="iPad"] .device-home {
+  width: 120px;
+  bottom: 18px;
+}
+
+.device-frame[data-notch="false"] .device-notch {
+  display: none;
+}
+
+.device-frame[data-category="Android"] .device-notch {
+  width: 16px;
+  height: 16px;
+  top: 18px;
 }
 
 .device-notch {
